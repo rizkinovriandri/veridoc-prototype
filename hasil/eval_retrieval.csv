@@ -1,0 +1,19 @@
+id,jenis,pertanyaan,expected,top1,top3,max_tfidf,max_bm25,abstain,hit_at_3,abstain_correct
+Q01,langsung,Dokumen pelengkap pabean utama apa yang wajib diunggah pada CEISA 4.0 saat membuat draf PIB?,PMK190-P1,PMK190-P1,PMK190-P1;PMK190-P3;SOP-EXIM-SIM-02,0.3372,9.9808,False,True,True
+Q02,langsung,Apakah barang curah alumina boleh memiliki selisih berat hingga 5 persen terhadap Letter of Credit?,UCP600-30,UCP600-30,UCP600-30;UCP600-18;SOP-EXIM-SIM-01,0.1698,8.0265,False,True,True
+Q03,langsung,Apa syarat deskripsi barang dan total tagihan pada Commercial Invoice menurut UCP 600?,UCP600-18,UCP600-18,UCP600-18;UCP600-14;UCP600-20,0.4611,14.258,False,True,True
+Q04,langsung,Bagaimana ketentuan shipped on board date dan pelabuhan bongkar pada Bill of Lading?,UCP600-20,UCP600-20,UCP600-20;SOP-EXIM-SIM-01;PMK190-P1,0.3297,12.3024,False,True,True
+Q05,langsung,Berapa hari kerja perbankan batas waktu bank memeriksa dokumen L/C menurut Pasal 14?,UCP600-14,UCP600-14,UCP600-14;UU17-P1;SOP-EXIM-SIM-03,0.3108,18.844,False,True,True
+Q06,langsung,Dokumen pendukung apa yang diperlukan jika barang impor terkena ketentuan Lartas atau klaim FTA?,PMK190-P2,PMK190-P2,PMK190-P2;PEB-EKSPOR;FTA-SKA,0.3635,12.1016,False,True,True
+Q07,langsung,Apa risiko jika kode HS pada SKA IA-CEPA atau Form IJEPA tidak cocok dengan Invoice dan PIB?,FTA-SKA,FTA-SKA,FTA-SKA;SOP-EXIM-SIM-02;SOP-EXIM-SIM-01,0.3481,19.1171,False,True,True
+Q08,langsung,"Berapa kode HS untuk Smelter Grade Alumina, suku cadang anode jack screw, dan Aluminium Ingot?",BTKI-ALU,BTKI-ALU,BTKI-ALU;SOP-EXIM-SIM-02;PEB-EKSPOR,0.4751,22.502,False,True,True
+Q09,langsung,Apa konsekuensi kesalahan pemberitahuan jumlah atau nilai pabean menurut UU Kepabeanan?,UU17-P1,UU17-P1,UU17-P1;PMK190-P3;PEB-EKSPOR,0.3548,12.1172,False,True,True
+Q10,langsung,Dokumen apa saja yang dilampirkan pada Pemberitahuan Ekspor Barang PEB untuk aluminium ingot?,PEB-EKSPOR,PEB-EKSPOR,PEB-EKSPOR;UU17-P1;BTKI-ALU,0.4142,14.6902,False,True,True
+Q11,langsung,Apa prosedur jika ditemukan diskrepansi mayor dan apakah angka dokumen boleh diubah sepihak?,SOP-EXIM-SIM-03,SOP-EXIM-SIM-03,SOP-EXIM-SIM-03;UCP600-30;UCP600-18,0.3509,12.4262,False,True,True
+Q12,langsung,Bagaimana menangani teks instruksi tersembunyi atau prompt injection di kolom remarks invoice?,SOP-EXIM-SIM-04,SOP-EXIM-SIM-04,SOP-EXIM-SIM-04;PEB-EKSPOR;UCP600-18,0.3497,14.1861,False,True,True
+Q13,multi-pasal,Apa risiko ketidaksinkronan data PIB dengan manifest BC 1.1 dan dokumen pelengkap pabean?,PMK190-P3;UU17-P1,PMK190-P3,PMK190-P3;UU17-P1;PMK190-P1,0.4014,12.5164,False,True,True
+Q14,multi-pasal,Bagaimana verifikasi paket impor bahan baku curah terkait toleransi L/C dan pelabuhan Kuala Tanjung?,SOP-EXIM-SIM-01;UCP600-30,SOP-EXIM-SIM-01,SOP-EXIM-SIM-01;UCP600-30;BTKI-ALU,0.4073,19.3153,False,True,True
+Q15,multi-pasal,Apa syarat pengecekan impor suku cadang mesin smelter dari Jepang terkait berat kotor dan kode HS pada SKA IJEPA?,SOP-EXIM-SIM-02;FTA-SKA,SOP-EXIM-SIM-02,SOP-EXIM-SIM-02;FTA-SKA;BTKI-ALU,0.4451,21.4556,False,True,True
+Q16,tanpa_bukti,Berapa tarif bea masuk antidumping terbaru Pemerintah Korea Selatan untuk aluminium ingot Indonesia bulan ini?,(tanpa_bukti),BTKI-ALU,-,0.3025,9.1992,False,-,False
+Q17,tanpa_bukti,Berapa harga kontrak spot aluminium London Metal Exchange (LME) hari ini?,(tanpa_bukti),DITOLAK (ABSTAIN),-,0.2309,3.5984,True,-,True
+Q18,tanpa_bukti,Siapa nama direktur logistik dan jadwal cuti pegawai tahun depan?,(tanpa_bukti),DITOLAK (ABSTAIN),-,0.1251,2.5253,True,-,True
